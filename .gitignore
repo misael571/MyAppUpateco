@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+
+# Android/IntelliJ
+.idea/
+*.iml
+local.properties
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+/captures
+.externalNativeBuild
+.cxx
+
+# VS Code
+.vscode/
+
+# Logs & Reports
+*.log
+/build
+
+# Secrets
+*.jks
+*.keystore
+google-services.json
+
